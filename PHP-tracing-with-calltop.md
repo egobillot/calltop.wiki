@@ -8,7 +8,7 @@ eBPF tracing based on usdt use the SystemTap probes. If your binary does not con
 
 Make sure your php has been build with `./configure --enable-dtrace`. With the help of readelf you will see in the core notes if there is  SystemTap probe descriptors.
 
-`readlelf -n $(which php) |grep Name`
+`readelf -n $(which php) |grep Name`
 
     Name: request__startup
     Name: request__shutdown
